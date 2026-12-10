@@ -36,15 +36,12 @@ jobs:
 
       - name: Prepare static site
         env:
-          DEPLOYMENT_CHAIN_ID: ${{ vars.DEPLOYMENT_CHAIN_ID }}
+          # Defaults to Sepolia; set the repository variable to override it.
+          DEPLOYMENT_CHAIN_ID: ${{ vars.DEPLOYMENT_CHAIN_ID || '11155111' }}
           DEPLOYMENT_MANIFEST_JSON: ${{ secrets.DEPLOYMENT_MANIFEST_JSON }}
         run: |
           set -euo pipefail
 
-          test -n "${DEPLOYMENT_CHAIN_ID}" || {
-            echo "Repository variable DEPLOYMENT_CHAIN_ID is required" >&2
-            exit 1
-          }
           test "${DEPLOYMENT_CHAIN_ID}" -eq "${DEPLOYMENT_CHAIN_ID}" || {
             echo "DEPLOYMENT_CHAIN_ID must be numeric" >&2
             exit 1

@@ -140,7 +140,7 @@ https://<github-user>.github.io/<repository>/frontend/
 
 In the repository settings, enable **Pages → GitHub Actions**, then create:
 
-- Repository variable `DEPLOYMENT_CHAIN_ID`, such as `11155111` for Sepolia.
+- Optional repository variable `DEPLOYMENT_CHAIN_ID`, such as `11155111` for Sepolia. It defaults to Sepolia when omitted.
 - Repository secret `DEPLOYMENT_MANIFEST_JSON`, containing the JSON generated at `deployments/<chainId>.json` after deployment.
 
 The manifest must contain `hook`, `referenceOracle`, `compliance`, `issuerVault`, and `poolId`. The workflow validates these fields before publishing. The hosted page does not provide an RPC itself; users connect MetaMask to the configured chain, and the frontend reads the connected network ID before loading the matching manifest.
