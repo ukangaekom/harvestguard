@@ -97,6 +97,26 @@ make frontend
 
 Connect the first Anvil account (`0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80`) in MetaMask on chain `31337`. The console reads the generated deployment manifest and exposes live anchor/deviation/staleness state, directional fee quotes, NAV publishing, allowlist updates, and vault rebalancing. It intentionally keeps the demo surface operator-focused; production swapping should use a Universal Router and a reviewed wallet flow.
 
+## Configure the deployed Sepolia router
+
+`make deploy-sepolia` deploys the HarvestGuard contracts but intentionally does not deploy a router. To configure the already-deployed Sepolia test router without redeploying the stack:
+
+```bash
+HOOK=0x0a24Cb34d221E6671905D8a251c536BD40c16880 \
+make configure-sepolia-router
+```
+
+The standalone script trusts Uniswap's Sepolia `PoolSwapTest` at `0x9B6b46e2c869aa39918Db7f52f5557FE577B6eEe`. To allow a particular MetaMask wallet at the same time, provide the deployed compliance registry and wallet:
+
+```bash
+HOOK=0x0a24Cb34d221E6671905D8a251c536BD40c16880 \
+COMPLIANCE=0x314592297cE4a7F43DDBDA2ae61ec2c5e8783536 \
+TRADER=0xYourWallet \
+make configure-sepolia-router
+```
+
+This changes only the existing hook's router allowlist and, when `TRADER` is supplied, the existing compliance allowlist. It does not redeploy or modify the PoolManager, tokens, oracle, vault, or pool.
+
 Try it against the running node (the private key is Anvil's public test key #0):
 
 ```bash
@@ -159,3 +179,67 @@ Avalanche Fuji deployment details: chain ID `43113`, RPC `https://api.avax-test.
 - The vault can only deploy one side of its funds when the pool price is outside the target range. The rest stays idle until arbitrage pulls the price back into range, which the `minFee` is designed to encourage.
 - ERC-3643 or other transfer-restricted tokens additionally need the PoolManager, routers and vault allowlisted at the token level.
 - Not audited. Don't use with real funds.
+
+
+
+### Contract Details
+
+
+```
+Test hTBILL token:
+0x1bF10964aC0dA732ea12ec79250d6BC35F75E4e2
+```
+
+```
+Sepolia USDC:
+0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238
+```
+
+```
+
+Hook: 0x0a24Cb34d221E6671905D8a251c536BD40c16880
+Vault: 0x4aF12DbE2B9AA0FA5d9A5939D77e5F90b919dDF1
+Oracle: 0x059e8F5199406090C12de1Df431AC30a02d3da16
+Compliance: 0xc63175D89cB5F05E5898f661672337FD18D31f37
+
+```
+
+```
+
+PoolManager:
+0xE03A1074c86CFeDd5C142C4F04F1a1536e203543
+
+RWA hTBILL:
+0x1bF10964aC0dA732ea12ec79250d6BC35F75E4e2
+
+Quote USDC:
+0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238
+
+ReferenceOracle:
+0x0B810111685841183950f4Ea42b8b1BBEAe9544F
+
+ComplianceRegistry:
+0x314592297cE4a7F43DDBDA2ae61ec2c5e8783536
+
+HarvestGuardHook:
+0x0a24Cb34d221E6671905D8a251c536BD40c16880
+
+IssuerLiquidityVault:
+0x6Bba25f19Cf36391caE98aF9751c51193561701A
+
+Pool ID:
+0xe2d8bc1b4c8ed5533490864398ee7966b8b4a4ef7ecdc6abc8920b6725ae1b64
+```
+
+
+### Links
+
+1. **Hooks:** https://sepolia.etherscan.io/address/0x0a24Cb34d221E6671905D8a251c536BD40c16880
+
+2. **Oracle:** https://sepolia.etherscan.io/address/0x0B810111685841183950f4Ea42b8b1BBEAe9544F
+
+3. **Compliances:** https://sepolia.etherscan.io/address/0x314592297cE4a7F43DDBDA2ae61ec2c5e8783536
+
+4. **Vault:** https://sepolia.etherscan.io/address/0x6Bba25f19Cf36391caE98aF9751c51193561701A
+
+5. **hTBILL token:** https://sepolia.etherscan.io/address/0x1bF10964aC0dA732ea12ec79250d6BC35F75E4e2
