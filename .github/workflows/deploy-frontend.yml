@@ -28,6 +28,11 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          # The Pages job only publishes static files. The Foundry libraries
+          # are present as repository entries but are not needed here, and
+          # older checkouts can incorrectly try to initialize them as submodules.
+          submodules: false
 
       - name: Prepare static site
         env:
