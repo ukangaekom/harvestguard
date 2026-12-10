@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HarvestGuard | RWA market console</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <nav><div class="brand"><span class="mark">✳</span><span>HarvestGuard</span></div><button id="connect">Connect wallet</button></nav>
+      <section class="hero"><div><p class="eyebrow">RWA market integrity layer</p><h1>Keep verified value<br /><em>close to market price.</em></h1><p class="lede">A live operator console for NAV anchoring, directional fees, compliant access, and issuer liquidity.</p></div><div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orb">HG</div></div></section>
+      <div id="notice" class="notice">Connect an Anvil wallet to load the local deployment.</div>
+      <section class="grid metrics"><article><span>Reference NAV</span><strong id="nav">—</strong><small id="updated">Waiting for oracle</small></article><article><span>Pool price</span><strong id="poolPrice">—</strong><small id="deviation">Deviation —</small></article><article><span>Market status</span><strong id="status">—</strong><small id="mode">—</small></article><article><span>Vault liquidity</span><strong id="liquidity">—</strong><small id="vaultState">—</small></article></section>
+      <section class="grid main-grid"><article class="panel chart-panel"><div class="panel-head"><div><p class="eyebrow">ANCHOR MONITOR</p><h2>Price discipline</h2></div><span class="pill" id="band">—</span></div><div class="chart"><div class="band-fill"></div><div class="line nav-line"></div><div class="line pool-line"></div><span class="label label-nav">NAV anchor</span><span class="label label-pool">pool</span></div><div class="legend"><span><i class="dot nav-dot"></i>Verified reference</span><span><i class="dot pool-dot"></i>Pool price</span></div></article><article class="panel"><div class="panel-head"><div><p class="eyebrow">FEE ENGINE</p><h2>Directional quote</h2></div></div><div class="fee-row"><div><span>Sell RWA</span><strong id="feeSell">—</strong></div><div><span>Buy RWA</span><strong id="feeBuy">—</strong></div></div><p class="muted">Fees are selected by the hook before each swap. Trades restoring the anchor receive the lowest fee.</p><button class="secondary" id="refresh">Refresh live state</button></article></section>
+      <section class="grid actions"><article class="panel"><p class="eyebrow">ATTESTOR</p><h2>Push a new NAV</h2><p class="muted">Update the reference used by the hook. Attestor only.</p><label>Price, quote per RWA<input id="navInput" value="1.00" inputmode="decimal" /></label><button id="pushNav">Publish reference</button></article><article class="panel"><p class="eyebrow">COMPLIANCE</p><h2>Eligibility registry</h2><p class="muted">Allow or remove a participant from swap and LP access.</p><label>Wallet address<input id="addressInput" placeholder="0x..." /></label><div class="button-row"><button id="allow">Allow wallet</button><button class="danger" id="deny">Revoke</button></div></article><article class="panel"><p class="eyebrow">ISSUER VAULT</p><h2>Keeper controls</h2><p class="muted">Re-centre concentrated liquidity around the current anchor.</p><button id="rebalance">Rebalance vault</button><button class="secondary" id="schedule">Schedule redemption demo</button></article></section>
+      <footer><span>LOCAL MODE · CHAIN <b id="chain">—</b></span><span id="addresses">Deployment not loaded</span></footer>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script><script src="./app.js"></script>
+  </body>
+</html>
