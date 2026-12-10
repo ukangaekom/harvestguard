@@ -1,0 +1,227 @@
+{"kind":"deck","id":"pr/ujaq0x","name":"Deck"}
+{"kind":"layout","layoutId":"f90cd966-7fef-41a1-9281-551fc5189340","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"5eedfb20-880e-4c3f-9a94-8867a5fa8c08","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/k1lsrn","slide":1,"title":"HARVESTGUARD · PROJECT PITCH","textShapes":6}
+{"kind":"textbox","id":"sh/1sz6t8r2","slide":1,"text":"HARVESTGUARD · PROJECT PITCH","textPreview":"HARVESTGUARD · PROJECT PITCH","textChars":28,"textLines":1,"bbox":[72,64,620,24]}
+{"kind":"textbox","id":"sh/eponit8r","slide":1,"text":"Compliance-aware\nliquidity for\ntokenized assets","textPreview":"Compliance-aware | liquidity for | tokenized assets","textChars":47,"textLines":3,"bbox":[72,136,720,246]}
+{"kind":"textbox","id":"sh/fqhory9w","slide":1,"text":"A Uniswap v4 hook that keeps RWA markets\nclose to verified value while enforcing eligibility at execution.","textPreview":"A Uniswap v4 hook that keeps RWA markets | close to verified value while enforcing eligibility at execution.","textChars":106,"textLines":2,"bbox":[76,424,610,66]}
+{"kind":"shape","id":"sh/sn65g3ql","slide":1,"bbox":[76,544,150,0]}
+{"kind":"textbox","id":"sh/tof6por6","slide":1,"text":"Sepolia testnet integration live","textPreview":"Sepolia testnet integration live","textChars":32,"textLines":1,"bbox":[76,568,360,24]}
+{"kind":"textbox","id":"sh/6lonet8f","slide":1,"text":"HarvestGuard","textPreview":"HarvestGuard","textChars":12,"textLines":1,"bbox":[890,584,300,28]}
+{"kind":"textbox","id":"sh/rmxony90","slide":1,"text":"RWA market integrity layer","textPreview":"RWA market integrity layer","textChars":26,"textLines":1,"bbox":[890,612,300,22]}
+{"kind":"notes","id":"nt/k1lsrn","slide":1,"text":"Project sources: README.md; src/HarvestGuardHook.sol; src/ComplianceRegistry.sol; src/IssuerLiquidityVault.sol; deployments/11155111.json. Deck date: 10 Dec 2026."}
+{"kind":"slide","id":"sl/83qdhu","slide":2,"title":"THE OPPORTUNITY","textShapes":13}
+{"kind":"textbox","id":"sh/vilw3exs","slide":2,"text":"THE OPPORTUNITY","textPreview":"THE OPPORTUNITY","textChars":15,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/wjudcjyd","slide":2,"text":"RWA markets need a control layer","textPreview":"RWA markets need a control layer","textChars":32,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/x43e5ofy","slide":2,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/mdsv69gb","slide":2,"text":"Tokenized assets bring regulated value on-chain. The pool still needs a way to express that value in every trade.","textPreview":"Tokenized assets bring regulated value on-chain. The pool still needs a way to express that value in every trade.","textChars":113,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/ne1czexw","slide":2,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/8fad8jyh","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"textbox","id":"sh/9g3u14f2","slide":2,"text":"On-chain settlement is fast.\nTrust is slower.","textPreview":"On-chain settlement is fast. | Trust is slower.","textChars":45,"textLines":2,"bbox":[64,236,400,132]}
+{"kind":"shape","id":"sh/69wvitgf","slide":2,"bbox":[520,232,204,216]}
+{"kind":"textbox","id":"sh/7a5wbyx0","slide":2,"text":"PRICE INTEGRITY","textPreview":"PRICE INTEGRITY","textChars":15,"textLines":1,"bbox":[540,258,164,26]}
+{"kind":"textbox","id":"sh/n6xgfmlo","slide":2,"text":"A pool price can drift away from the latest verified NAV.","textPreview":"A pool price can drift away from the latest verified NAV.","textChars":57,"textLines":1,"bbox":[540,302,164,110]}
+{"kind":"shape","id":"sh/mlozmh43","slide":2,"bbox":[754,232,204,216]}
+{"kind":"textbox","id":"sh/98fyhc3u","slide":2,"text":"ACCESS CONTROL","textPreview":"ACCESS CONTROL","textChars":14,"textLines":1,"bbox":[774,258,164,26]}
+{"kind":"textbox","id":"sh/876ho7m9","slide":2,"text":"Eligibility rules must hold at the moment a swap or LP action executes.","textPreview":"Eligibility rules must hold at the moment a swap or LP action executes.","textChars":71,"textLines":1,"bbox":[774,302,164,110]}
+{"kind":"shape","id":"sh/vah0jml0","slide":2,"bbox":[988,232,204,216]}
+{"kind":"textbox","id":"sh/u98zqh4f","slide":2,"text":"LIQUIDITY BEHAVIOR","textPreview":"LIQUIDITY BEHAVIOR","textChars":18,"textLines":1,"bbox":[1008,258,164,26]}
+{"kind":"textbox","id":"sh/hczilw3q","slide":2,"text":"Liquidity should reinforce fair value and support orderly redemption.","textPreview":"Liquidity should reinforce fair value and support orderly redemption.","textChars":69,"textLines":1,"bbox":[1008,302,164,110]}
+{"kind":"shape","id":"sh/wbqhsrml","slide":2,"bbox":[64,520,1088,72]}
+{"kind":"textbox","id":"sh/jeh0n6lw","slide":2,"text":"HarvestGuard combines the three controls at the pool boundary.","textPreview":"HarvestGuard combines the three controls at the pool boundary.","textChars":62,"textLines":1,"bbox":[92,542,920,28]}
+{"kind":"notes","id":"nt/83qdhu","slide":2,"text":"Source: README.md describes the product as tying a pool to an attested reference price, enforcing an allowlist, charging direction-aware fees, and funding actively managed liquidity. This slide is a product framing, not a market-size claim."}
+{"kind":"slide","id":"sl/iaji2p","slide":3,"title":"THE PRODUCT","textShapes":15}
+{"kind":"textbox","id":"sh/9kf6pgbu","slide":3,"text":"THE PRODUCT","textPreview":"THE PRODUCT","textChars":11,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/mhone1cj","slide":3,"text":"One hook, three protections","textPreview":"One hook, three protections","textChars":27,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/nixon6to","slide":3,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/wnqpkvul","slide":3,"text":"HarvestGuard turns policy into pool behavior through Uniswap v4 hook callbacks.","textPreview":"HarvestGuard turns policy into pool behavior through Uniswap v4 hook callbacks.","textChars":79,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/xoz6t0b6","slide":3,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/alo7ilcf","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"shape","id":"sh/bmhorqt0","slide":3,"bbox":[522,258,238,160]}
+{"kind":"textbox","id":"sh/kbqpovuh","slide":3,"text":"HarvestGuard\nHook","textPreview":"HarvestGuard | Hook","textChars":17,"textLines":2,"bbox":[550,292,182,72]}
+{"kind":"shape","id":"sh/lcz6x0b2","slide":3,"bbox":[72,204,366,100]}
+{"kind":"textbox","id":"sh/t0r658jq","slide":3,"text":"NAV anchor","textPreview":"NAV anchor","textChars":10,"textLines":1,"bbox":[96,222,210,28]}
+{"kind":"textbox","id":"sh/8zi5c3i5","slide":3,"text":"ReferenceOracle supplies the attested price used by the pool.","textPreview":"ReferenceOracle supplies the attested price used by the pool.","textChars":61,"textLines":1,"bbox":[96,255,302,36]}
+{"kind":"textbox","id":"sh/7y9o3y1k","slide":3,"text":"beforeSwap","textPreview":"beforeSwap","textChars":10,"textLines":1,"bbox":[800,238,130,30]}
+{"kind":"shape","id":"sh/6x0natkz","slide":3,"bbox":[438,254,84,84]}
+{"kind":"shape","id":"sh/h4b69sjm","slide":3,"bbox":[760,253,40,85]}
+{"kind":"shape","id":"sh/g325gni1","slide":3,"bbox":[72,352,366,100]}
+{"kind":"textbox","id":"sh/f2to7i1g","slide":3,"text":"Compliance gate","textPreview":"Compliance gate","textChars":15,"textLines":1,"bbox":[96,370,210,28]}
+{"kind":"textbox","id":"sh/u10ned0b","slide":3,"text":"ComplianceRegistry checks wallet eligibility for swaps and LP actions.","textPreview":"ComplianceRegistry checks wallet eligibility for swaps and LP actions.","textChars":70,"textLines":1,"bbox":[96,403,302,36]}
+{"kind":"textbox","id":"sh/x87mdoji","slide":3,"text":"beforeSwap + beforeAddLiquidity","textPreview":"beforeSwap + beforeAddLiquidity","textChars":31,"textLines":1,"bbox":[800,386,230,30]}
+{"kind":"shape","id":"sh/w7y54j2x","slide":3,"bbox":[438,338,84,64]}
+{"kind":"shape","id":"sh/ob25kjat","slide":3,"bbox":[760,338,40,63]}
+{"kind":"shape","id":"sh/pcb6tore","slide":3,"bbox":[72,500,366,100]}
+{"kind":"textbox","id":"sh/2pknitsn","slide":3,"text":"Issuer liquidity vault","textPreview":"Issuer liquidity vault","textChars":22,"textLines":1,"bbox":[96,518,210,28]}
+{"kind":"textbox","id":"sh/nqtory98","slide":3,"text":"Concentrated liquidity re-centers around NAV or the redemption price.","textPreview":"Concentrated liquidity re-centers around NAV or the redemption price.","textChars":69,"textLines":1,"bbox":[96,551,302,36]}
+{"kind":"textbox","id":"sh/cfm5o3ap","slide":3,"text":"rebalance","textPreview":"rebalance","textChars":9,"textLines":1,"bbox":[800,534,130,30]}
+{"kind":"shape","id":"sh/xgv6x8ra","slide":3,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/adknmtsz","slide":3,"bbox":[0,0,0,0]}
+{"kind":"notes","id":"nt/iaji2p","slide":3,"text":"Sources: src/HarvestGuardHook.sol (getHookPermissions, beforeSwap, beforeAddLiquidity, setTrustedRouter); src/ReferenceOracle.sol; src/ComplianceRegistry.sol; src/IssuerLiquidityVault.sol."}
+{"kind":"slide","id":"sl/f52hzb","slide":4,"title":"THE EXECUTION PATH","textShapes":14}
+{"kind":"textbox","id":"sh/je1c3u9c","slide":4,"text":"THE EXECUTION PATH","textPreview":"THE EXECUTION PATH","textChars":18,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/kfadcfqx","slide":4,"text":"A compliant swap moves through the stack","textPreview":"A compliant swap moves through the stack","textChars":40,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/5gju5kri","slide":4,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/6hsvep83","slide":4,"text":"The user keeps the wallet. The hook keeps the rules close to settlement.","textPreview":"The user keeps the wallet. The hook keeps the rules close to settlement.","textChars":72,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/7i1c7u9o","slide":4,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/sjadgzq9","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"shape","id":"sh/tkje94ru","slide":4,"bbox":[76,270,168,92]}
+{"kind":"textbox","id":"sh/ulcvi98f","slide":4,"text":"MetaMask\ntrader","textPreview":"MetaMask | trader","textChars":15,"textLines":2,"bbox":[96,292,128,48]}
+{"kind":"shape","id":"sh/fmlwbe9k","slide":4,"bbox":[302,270,176,92]}
+{"kind":"textbox","id":"sh/n6p8nixw","slide":4,"text":"Trusted\nrouter","textPreview":"Trusted | router","textChars":14,"textLines":2,"bbox":[322,292,136,48]}
+{"kind":"shape","id":"sh/m5g7uxgb","slide":4,"bbox":[536,252,224,128]}
+{"kind":"textbox","id":"sh/987qpsf2","slide":4,"text":"PoolManager\n+ RWA pool","textPreview":"PoolManager | + RWA pool","textChars":22,"textLines":2,"bbox":[564,285,168,62]}
+{"kind":"shape","id":"sh/o7ypwnyh","slide":4,"bbox":[840,182,300,82]}
+{"kind":"textbox","id":"sh/z258jixk","slide":4,"text":"ReferenceOracle\nattested NAV","textPreview":"ReferenceOracle | attested NAV","textChars":28,"textLines":2,"bbox":[866,202,248,42]}
+{"kind":"shape","id":"sh/e1w7qdgf","slide":4,"bbox":[840,294,300,82]}
+{"kind":"textbox","id":"sh/14nqlsfq","slide":4,"text":"ComplianceRegistry\nwallet eligibility","textPreview":"ComplianceRegistry | wallet eligibility","textChars":37,"textLines":2,"bbox":[866,314,248,42]}
+{"kind":"shape","id":"sh/03epsny5","slide":4,"bbox":[840,406,300,82]}
+{"kind":"textbox","id":"sh/jy98v2x4","slide":4,"text":"IssuerLiquidityVault\nactive liquidity","textPreview":"IssuerLiquidityVault | active liquidity","textChars":37,"textLines":2,"bbox":[866,426,248,42]}
+{"kind":"shape","id":"sh/ix0r2hgj","slide":4,"bbox":[244,316,58,0]}
+{"kind":"shape","id":"sh/e54ja543","slide":4,"bbox":[478,316,58,0]}
+{"kind":"shape","id":"sh/f6dkjalo","slide":4,"bbox":[760,223,80,93]}
+{"kind":"shape","id":"sh/g7m1cfmt","slide":4,"bbox":[760,316,80,19]}
+{"kind":"shape","id":"sh/18v2lk3e","slide":4,"bbox":[760,316,80,131]}
+{"kind":"textbox","id":"sh/29o3ep4z","slide":4,"text":"beforeSwap","textPreview":"beforeSwap","textChars":10,"textLines":1,"bbox":[566,412,164,30]}
+{"kind":"textbox","id":"sh/3uxknalk","slide":4,"text":"Rules execute before balances move.","textPreview":"Rules execute before balances move.","textChars":35,"textLines":1,"bbox":[76,512,570,36]}
+{"kind":"textbox","id":"sh/ov6lgfm5","slide":4,"text":"The trusted router is allowlisted by the hook, while the user remains compliance-approved through tx.origin.","textPreview":"The trusted router is allowlisted by the hook, while the user remains compliance-approved through tx.origin.","textChars":108,"textLines":1,"bbox":[76,552,650,44]}
+{"kind":"notes","id":"nt/f52hzb","slide":4,"text":"Sources: src/HarvestGuardHook.sol (_checkCompliance, trustedRouter); src/ComplianceRegistry.sol; src/IssuerLiquidityVault.sol; lib/v4-periphery/lib/v4-core/src/test/PoolSwapTest.sol."}
+{"kind":"slide","id":"sl/od4m00","slide":5,"title":"THE MECHANISM","textShapes":22}
+{"kind":"textbox","id":"sh/y9sbylg3","slide":5,"text":"THE MECHANISM","textPreview":"THE MECHANISM","textChars":13,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/lwju90fu","slide":5,"text":"Directional fees and circuit breakers","textPreview":"Directional fees and circuit breakers","textChars":37,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/kvat0vy9","slide":5,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/7ylcbqxk","slide":5,"text":"The hook makes the fee depend on where the trade moves the pool relative to its anchor.","textPreview":"The hook makes the fee depend on where the trade moves the pool relative to its anchor.","textChars":87,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/6xcb25gz","slide":5,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/t03ud0fq","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"textbox","id":"sh/8zut4vy5","slide":5,"text":"Trade direction matters","textPreview":"Trade direction matters","textChars":23,"textLines":1,"bbox":[64,222,360,34]}
+{"kind":"textbox","id":"sh/n2hsz6xg","slide":5,"text":"Trades that restore the anchor receive the lowest fee. Trades that deepen deviation pay more, up to the configured cap.","textPreview":"Trades that restore the anchor receive the lowest fee. Trades that deepen deviation pay more, up to the configured cap.","textChars":119,"textLines":1,"bbox":[64,270,350,104]}
+{"kind":"shape","id":"sh/218bq1gv","slide":5,"bbox":[486,218,204,182]}
+{"kind":"textbox","id":"sh/43yxcrup","slide":5,"text":"0.01%","textPreview":"0.01%","textChars":5,"textLines":1,"bbox":[508,250,160,42]}
+{"kind":"textbox","id":"sh/p47y5wba","slide":5,"text":"min fee","textPreview":"min fee","textChars":7,"textLines":1,"bbox":[508,298,160,24]}
+{"kind":"textbox","id":"sh/21gfa1cz","slide":5,"text":"Restores anchor","textPreview":"Restores anchor","textChars":15,"textLines":1,"bbox":[508,342,160,34]}
+{"kind":"shape","id":"sh/32pg36tk","slide":5,"bbox":[690,308,22,0]}
+{"kind":"shape","id":"sh/cryxgbu1","slide":5,"bbox":[712,218,204,182]}
+{"kind":"textbox","id":"sh/dsry9gbm","slide":5,"text":"0.05%","textPreview":"0.05%","textChars":5,"textLines":1,"bbox":[734,250,160,42]}
+{"kind":"textbox","id":"sh/qpgfe1cv","slide":5,"text":"base fee","textPreview":"base fee","textChars":8,"textLines":1,"bbox":[734,298,160,24]}
+{"kind":"textbox","id":"sh/rqpg76tg","slide":5,"text":"Inside tolerance band","textPreview":"Inside tolerance band","textChars":21,"textLines":1,"bbox":[734,342,160,34]}
+{"kind":"shape","id":"sh/svex47ux","slide":5,"bbox":[916,308,22,0]}
+{"kind":"shape","id":"sh/twnexcb2","slide":5,"bbox":[938,218,204,182]}
+{"kind":"textbox","id":"sh/9sfe1836","slide":5,"text":"1.00%","textPreview":"1.00%","textChars":5,"textLines":1,"bbox":[960,250,160,42]}
+{"kind":"textbox","id":"sh/8r6ds3ml","slide":5,"text":"max fee","textPreview":"max fee","textChars":7,"textLines":1,"bbox":[960,298,160,24]}
+{"kind":"textbox","id":"sh/nqxwzyl0","slide":5,"text":"Outside band or stale NAV","textPreview":"Outside band or stale NAV","textChars":25,"textLines":1,"bbox":[960,342,160,34]}
+{"kind":"shape","id":"sh/mpovqt4f","slide":5,"bbox":[64,466,310,0]}
+{"kind":"textbox","id":"sh/xwze5s32","slide":5,"text":"Stale NAV","textPreview":"Stale NAV","textChars":9,"textLines":1,"bbox":[64,486,310,26]}
+{"kind":"textbox","id":"sh/wv6dwnmh","slide":5,"text":"Circuit breaker prevents normal trading when the reference is too old.","textPreview":"Circuit breaker prevents normal trading when the reference is too old.","textChars":70,"textLines":1,"bbox":[64,522,310,62]}
+{"kind":"shape","id":"sh/vuxw3ilw","slide":5,"bbox":[444,466,310,0]}
+{"kind":"textbox","id":"sh/atovud4r","slide":5,"text":"Redemption window","textPreview":"Redemption window","textChars":17,"textLines":1,"bbox":[444,486,310,26]}
+{"kind":"textbox","id":"sh/5kze9s3e","slide":5,"text":"The issuer's committed redemption price becomes the active anchor.","textPreview":"The issuer's committed redemption price becomes the active anchor.","textChars":66,"textLines":1,"bbox":[444,522,310,62]}
+{"kind":"shape","id":"sh/kjqd0nmt","slide":5,"bbox":[824,466,310,0]}
+{"kind":"textbox","id":"sh/250bupkb","slide":5,"text":"Dynamic fee pool","textPreview":"Dynamic fee pool","textChars":16,"textLines":1,"bbox":[824,486,310,26]}
+{"kind":"textbox","id":"sh/36ts3u1w","slide":5,"text":"The pool is created with Uniswap v4's dynamic fee flag.","textPreview":"The pool is created with Uniswap v4's dynamic fee flag.","textChars":55,"textLines":1,"bbox":[824,522,310,62]}
+{"kind":"notes","id":"nt/od4m00","slide":5,"text":"Sources: src/HarvestGuardHook.sol (_computeFee, _anchor, stale and redemption logic); script/DeployHarvestGuard.s.sol (minFee 100, baseFee 500, maxFee 10_000, dynamic fee flag). Percentages are token-pool fee units rendered as percentages."}
+{"kind":"slide","id":"sl/iz572q","slide":6,"title":"CURRENT PROOF","textShapes":10}
+{"kind":"textbox","id":"sh/krytcbix","slide":6,"text":"CURRENT PROOF","textPreview":"CURRENT PROOF","textChars":13,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/zqpsj61c","slide":6,"text":"The stack is deployed on Sepolia","textPreview":"The stack is deployed on Sepolia","textChars":32,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/ypgba10r","slide":6,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/xo7ahwjm","slide":6,"text":"The frontend now resolves the live chain manifest and the deployed hook trusts an existing Sepolia test router.","textPreview":"The frontend now resolves the live chain manifest and the deployed hook trusts an existing Sepolia test router.","textChars":111,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/cnyt8bi1","slide":6,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/bm5sf61g","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"textbox","id":"sh/alwr610v","slide":6,"text":"CHAIN 11155111 · SEPOLIA","textPreview":"CHAIN 11155111 · SEPOLIA","textChars":24,"textLines":1,"bbox":[64,214,210,30]}
+{"kind":"textbox","id":"sh/pknadwja","slide":6,"text":"Deployment manifest","textPreview":"Deployment manifest","textChars":19,"textLines":1,"bbox":[64,272,360,28]}
+{"kind":"textbox","id":"sh/oje94rip","slide":6,"text":"deployments/11155111.json","textPreview":"deployments/11155111.json","textChars":25,"textLines":1,"bbox":[64,308,360,24]}
+{"kind":"shape","id":"sh/rmtwf6xs","slide":6,"bbox":[64,410,334,150]}
+{"kind":"textbox","id":"sh/sn2xobex","slide":6,"text":"Router trust verified","textPreview":"Router trust verified","textChars":21,"textLines":1,"bbox":[88,436,286,28]}
+{"kind":"textbox","id":"sh/dovehgfi","slide":6,"text":"The hook's trustedRouter flag returns true for the configured Sepolia router.","textPreview":"The hook's trustedRouter flag returns true for the configured Sepolia router.","textChars":77,"textLines":1,"bbox":[88,480,278,52]}
+{"kind":"table","id":"tb/tcnq10rm","slide":6,"name":"","rows":6,"cols":2,"preview":"PoolManager | 0xE03A1074c86CFeDd5C142C4F04F1a1536e203543","bbox":[464,206,688,364]}
+{"kind":"notes","id":"nt/iz572q","slide":6,"text":"Sources: deployments/11155111.json; on-chain readback completed 10 Dec 2026; configuration transaction 0xf4e0daf3dcbf574d160985a4f4f4c073e7986f90d2c6214a1ed3c60984c091d5. Official Uniswap deployments reference: https://developers.uniswap.org/deployments."}
+{"kind":"slide","id":"sl/3muozw","slide":7,"title":"THE EXPERIENCE","textShapes":19}
+{"kind":"textbox","id":"sh/7y9gjqxo","slide":7,"text":"THE EXPERIENCE","textPreview":"THE EXPERIENCE","textChars":14,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/8zixsve9","slide":7,"text":"The frontend is shaped around the operator workflow","textPreview":"The frontend is shaped around the operator workflow","textChars":51,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/90ryl0fu","slide":7,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/u10fu5wf","slide":7,"text":"MetaMask remains the signing surface. HarvestGuard exposes the state that matters before a trade.","textPreview":"MetaMask remains the signing surface. HarvestGuard exposes the state that matters before a trade.","textChars":97,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/v29gnax0","slide":7,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/w3ixwvel","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"textbox","id":"sh/hobyp0fq","slide":7,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[64,234,40,28]}
+{"kind":"shape","id":"sh/ipkfy5wb","slide":7,"bbox":[64,278,210,0]}
+{"kind":"textbox","id":"sh/jqtgraxw","slide":7,"text":"Connect wallet","textPreview":"Connect wallet","textChars":14,"textLines":1,"bbox":[64,300,220,30]}
+{"kind":"textbox","id":"sh/bq5szexs","slide":7,"text":"Read chain manifest and live pool state","textPreview":"Read chain manifest and live pool state","textChars":39,"textLines":1,"bbox":[64,348,226,78]}
+{"kind":"shape","id":"sh/qpwb69gn","slide":7,"bbox":[286,320,34,0]}
+{"kind":"textbox","id":"sh/ds7a14fy","slide":7,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[350,234,40,28]}
+{"kind":"shape","id":"sh/cryt8zyd","slide":7,"bbox":[350,278,210,0]}
+{"kind":"textbox","id":"sh/325svuxw","slide":7,"text":"Check eligibility","textPreview":"Check eligibility","textChars":17,"textLines":1,"bbox":[350,300,220,30]}
+{"kind":"textbox","id":"sh/21wb2pgb","slide":7,"text":"Compliance status is visible before a swap","textPreview":"Compliance status is visible before a swap","textChars":42,"textLines":1,"bbox":[350,348,226,78]}
+{"kind":"shape","id":"sh/ponax4f2","slide":7,"bbox":[572,320,34,0]}
+{"kind":"textbox","id":"sh/o3et4zyh","slide":7,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[636,234,40,28]}
+{"kind":"shape","id":"sh/ny9c7yx0","slide":7,"bbox":[636,278,210,0]}
+{"kind":"textbox","id":"sh/mxgbetwv","slide":7,"text":"Approve token","textPreview":"Approve token","textChars":13,"textLines":1,"bbox":[636,300,220,30]}
+{"kind":"textbox","id":"sh/idkv6xg3","slide":7,"text":"The wallet grants the router input-token allowance","textPreview":"The wallet grants the router input-token allowance","textChars":50,"textLines":1,"bbox":[636,348,226,78]}
+{"kind":"shape","id":"sh/jetwzih8","slide":7,"bbox":[858,320,34,0]}
+{"kind":"textbox","id":"sh/kf2d8nyt","slide":7,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[922,234,40,28]}
+{"kind":"shape","id":"sh/5gbe1sze","slide":7,"bbox":[922,278,210,0]}
+{"kind":"textbox","id":"sh/6hkfaxgz","slide":7,"text":"Execute swap","textPreview":"Execute swap","textChars":12,"textLines":1,"bbox":[922,300,220,30]}
+{"kind":"textbox","id":"sh/7idw32hk","slide":7,"text":"Exact-input trade enters the v4 pool","textPreview":"Exact-input trade enters the v4 pool","textChars":36,"textLines":1,"bbox":[922,348,226,78]}
+{"kind":"shape","id":"sh/sjmxc7y5","slide":7,"bbox":[64,486,1088,92]}
+{"kind":"textbox","id":"sh/tkve5czq","slide":7,"text":"Current readiness","textPreview":"Current readiness","textChars":17,"textLines":1,"bbox":[92,508,190,22]}
+{"kind":"textbox","id":"sh/ml0vyd0v","slide":7,"text":"Contracts, router trust, and swap UI are live.\nThe Sepolia vault still needs token funding and liquidity before a trade can settle.","textPreview":"Contracts, router trust, and swap UI are live. | The Sepolia vault still needs token funding and liquidity before a trade can settle.","textChars":131,"textLines":2,"bbox":[300,502,790,48]}
+{"kind":"notes","id":"nt/3muozw","slide":7,"text":"Sources: frontend/index.html; frontend/app.js; frontend/serve.py; deployments/11155111.json. The readiness statement reflects the on-chain readback that vault liquidity and both deployer token balances are currently zero."}
+{"kind":"slide","id":"sl/yzsjlc","slide":8,"title":"THE ADVANTAGE","textShapes":14}
+{"kind":"textbox","id":"sh/vexknyt8","slide":8,"text":"THE ADVANTAGE","textPreview":"THE ADVANTAGE","textChars":13,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/wf6lwjut","slide":8,"text":"Policy lives where settlement happens","textPreview":"Policy lives where settlement happens","textChars":37,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/hgf2poby","slide":8,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/iho3ytsj","slide":8,"text":"The architecture is composable for wallets and routers, while the market rules remain attached to the pool.","textPreview":"The architecture is composable for wallets and routers, while the market rules remain attached to the pool.","textChars":107,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/jixkryt4","slide":8,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/4j6l03ap","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"shape","id":"sh/5kf2t8ba","slide":8,"bbox":[64,220,470,300]}
+{"kind":"textbox","id":"sh/ylkjm9cf","slide":8,"text":"A programmable policy layer","textPreview":"A programmable policy layer","textChars":27,"textLines":1,"bbox":[94,252,400,32]}
+{"kind":"shape","id":"sh/zmdkfut0","slide":8,"bbox":[96,334,12,12]}
+{"kind":"textbox","id":"sh/3u5c3q9w","slide":8,"text":"NAV-aware fee behavior is enforced by the hook.","textPreview":"NAV-aware fee behavior is enforced by the hook.","textChars":47,"textLines":1,"bbox":[128,330,354,40]}
+{"kind":"shape","id":"sh/itwbulsb","slide":8,"bbox":[96,388,12,12]}
+{"kind":"textbox","id":"sh/5wnu50r2","slide":8,"text":"Allowlist checks cover swaps and liquidity actions.","textPreview":"Allowlist checks cover swaps and liquidity actions.","textChars":51,"textLines":1,"bbox":[128,384,354,40]}
+{"kind":"shape","id":"sh/4vetwvah","slide":8,"bbox":[96,442,12,12]}
+{"kind":"textbox","id":"sh/v6lcz6t0","slide":8,"text":"The issuer vault can re-center liquidity around the active anchor.","textPreview":"The issuer vault can re-center liquidity around the active anchor.","textChars":66,"textLines":1,"bbox":[128,438,354,40]}
+{"kind":"shape","id":"sh/u5cbqlsf","slide":8,"bbox":[670,220,482,300]}
+{"kind":"textbox","id":"sh/hsnu1gr6","slide":8,"text":"Composable by design","textPreview":"Composable by design","textChars":20,"textLines":1,"bbox":[702,252,410,32]}
+{"kind":"textbox","id":"sh/g7etsbal","slide":8,"text":"Wallet","textPreview":"Wallet","textChars":6,"textLines":1,"bbox":[710,334,110,24]}
+{"kind":"textbox","id":"sh/72lcv6to","slide":8,"text":"Router","textPreview":"Router","textChars":6,"textLines":1,"bbox":[870,334,110,24]}
+{"kind":"textbox","id":"sh/61cbm1sj","slide":8,"text":"Pool","textPreview":"Pool","textChars":4,"textLines":1,"bbox":[1032,334,80,24]}
+{"kind":"shape","id":"sh/axsve1cb","slide":8,"bbox":[790,346,62,0]}
+{"kind":"shape","id":"sh/by1c76dw","slide":8,"bbox":[950,346,62,0]}
+{"kind":"textbox","id":"sh/wzadgbu1","slide":8,"text":"The integration surface can change without moving compliance and price controls out of the hook.","textPreview":"The integration surface can change without moving compliance and price controls out of the hook.","textChars":96,"textLines":1,"bbox":[710,404,390,62]}
+{"kind":"notes","id":"nt/yzsjlc","slide":8,"text":"Sources: README.md; src/HarvestGuardHook.sol; src/IssuerLiquidityVault.sol; script/ConfigureSepoliaRouter.s.sol. The slide frames architecture characteristics, not a claim of completed production audit or market adoption."}
+{"kind":"slide","id":"sl/ds8see","slide":9,"title":"THE PATH FORWARD","textShapes":18}
+{"kind":"textbox","id":"sh/czm9kbmd","slide":9,"text":"THE PATH FORWARD","textPreview":"THE PATH FORWARD","textChars":16,"textLines":1,"bbox":[64,42,560,18]}
+{"kind":"textbox","id":"sh/bytsb6ls","slide":9,"text":"From testnet proof to production rails","textPreview":"From testnet proof to production rails","textChars":38,"textLines":1,"bbox":[64,72,1050,64]}
+{"kind":"shape","id":"sh/qxkri147","slide":9,"bbox":[64,150,1152,0]}
+{"kind":"textbox","id":"sh/pwba9w3m","slide":9,"text":"The next milestone is concrete: fund the vault and complete the first end-to-end swap.","textPreview":"The next milestone is concrete: fund the vault and complete the first end-to-end swap.","textChars":86,"textLines":1,"bbox":[64,162,1120,28]}
+{"kind":"textbox","id":"sh/ob29grm1","slide":9,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[64,682,420,18]}
+{"kind":"textbox","id":"sh/3ats7mlg","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"shape","id":"sh/29kre14b","slide":9,"bbox":[64,244,250,220]}
+{"kind":"textbox","id":"sh/9sfal03q","slide":9,"text":"NOW","textPreview":"NOW","textChars":3,"textLines":1,"bbox":[86,270,200,20]}
+{"kind":"textbox","id":"sh/876tcvml","slide":9,"text":"Sepolia stack","textPreview":"Sepolia stack","textChars":13,"textLines":1,"bbox":[86,312,200,32]}
+{"kind":"textbox","id":"sh/edwvml03","slide":9,"text":"Contracts deployed, manifest wired, router trust configured.","textPreview":"Contracts deployed, manifest wired, router trust configured.","textChars":60,"textLines":1,"bbox":[86,364,200,74]}
+{"kind":"shape","id":"sh/fe5wfq1o","slide":9,"bbox":[314,354,36,0]}
+{"kind":"shape","id":"sh/0fedobi9","slide":9,"bbox":[350,244,250,220]}
+{"kind":"textbox","id":"sh/1gnehgju","slide":9,"text":"NEXT","textPreview":"NEXT","textChars":4,"textLines":1,"bbox":[372,270,200,20]}
+{"kind":"textbox","id":"sh/69cvi107","slide":9,"text":"Fund the demo","textPreview":"Fund the demo","textChars":13,"textLines":1,"bbox":[372,312,200,32]}
+{"kind":"textbox","id":"sh/ralwb61s","slide":9,"text":"Acquire Sepolia USDC, mint test hTBILL, deposit both tokens, rebalance vault.","textPreview":"Acquire Sepolia USDC, mint test hTBILL, deposit both tokens, rebalance vault.","textChars":77,"textLines":1,"bbox":[372,364,200,74]}
+{"kind":"shape","id":"sh/sbudkbix","slide":9,"bbox":[600,354,36,0]}
+{"kind":"shape","id":"sh/tcnedgji","slide":9,"bbox":[636,244,250,220]}
+{"kind":"textbox","id":"sh/a5gfu50b","slide":9,"text":"THEN","textPreview":"THEN","textChars":4,"textLines":1,"bbox":[658,270,200,20]}
+{"kind":"textbox","id":"sh/b6pwnahw","slide":9,"text":"Production router","textPreview":"Production router","textChars":17,"textLines":1,"bbox":[658,312,200,32]}
+{"kind":"textbox","id":"sh/7qhsf2h8","slide":9,"text":"Replace the test router with a reviewed application or Universal Router integration.","textPreview":"Replace the test router with a reviewed application or Universal Router integration.","textChars":84,"textLines":1,"bbox":[658,364,200,74]}
+{"kind":"shape","id":"sh/mp8bmxgn","slide":9,"bbox":[886,354,36,0]}
+{"kind":"shape","id":"sh/9szahsze","slide":9,"bbox":[922,244,250,220]}
+{"kind":"textbox","id":"sh/8rqtonyt","slide":9,"text":"SCALE","textPreview":"SCALE","textChars":5,"textLines":1,"bbox":[944,270,200,20]}
+{"kind":"textbox","id":"sh/ve1cj2hk","slide":9,"text":"Market controls","textPreview":"Market controls","textChars":15,"textLines":1,"bbox":[944,312,200,32]}
+{"kind":"textbox","id":"sh/udsbqxgz","slide":9,"text":"Harden oracle attestations, automate keepers, and extend compliance across assets.","textPreview":"Harden oracle attestations, automate keepers, and extend compliance across assets.","textChars":82,"textLines":1,"bbox":[944,364,200,74]}
+{"kind":"textbox","id":"sh/hgjulcza","slide":9,"text":"The product is already testable. Funding and production hardening are the bridge to real market use.","textPreview":"The product is already testable. Funding and production hardening are the bridge to real market use.","textChars":100,"textLines":1,"bbox":[64,548,1080,32]}
+{"kind":"notes","id":"nt/ds8see","slide":9,"text":"Sources: current repository state, deployments/11155111.json, and the documented zero-liquidity Sepolia state. Production router and oracle hardening are roadmap items, not completed features."}
+{"kind":"slide","id":"sl/l05pl6","slide":10,"title":"HARVESTGUARD","textShapes":6}
+{"kind":"textbox","id":"sh/nahcfudk","slide":10,"text":"HARVESTGUARD","textPreview":"HARVESTGUARD","textChars":12,"textLines":1,"bbox":[72,66,420,24]}
+{"kind":"textbox","id":"sh/obad8zu5","slide":10,"text":"Make compliant RWA\nliquidity usable.","textPreview":"Make compliant RWA | liquidity usable.","textChars":36,"textLines":2,"bbox":[72,156,700,148]}
+{"kind":"textbox","id":"sh/pcjuh4vq","slide":10,"text":"A live Uniswap v4 hook, a working operator console,\nand a clear path from testnet proof to production rails.","textPreview":"A live Uniswap v4 hook, a working operator console, | and a clear path from testnet proof to production rails.","textChars":108,"textLines":2,"bbox":[76,354,620,64]}
+{"kind":"shape","id":"sh/e58b2pc3","slide":10,"bbox":[76,506,520,82]}
+{"kind":"textbox","id":"sh/f6hcbudo","slide":10,"text":"Next proof point: fund the Sepolia vault and execute the first end-to-end swap.","textPreview":"Next proof point: fund the Sepolia vault and execute the first end-to-end swap.","textChars":79,"textLines":1,"bbox":[100,528,472,38]}
+{"kind":"textbox","id":"sh/g7qt4fut","slide":10,"text":"github.com/ukangaekom/harvestguard","textPreview":"github.com/ukangaekom/harvestguard","textChars":34,"textLines":1,"bbox":[76,654,500,22]}
+{"kind":"textbox","id":"sh/18zudkve","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1190,682,26,18]}
+{"kind":"notes","id":"nt/l05pl6","slide":10,"text":"Project source: repository README.md and current deployment manifest. GitHub repository shown as provided by the project context."}
