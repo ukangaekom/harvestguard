@@ -37,7 +37,8 @@ jobs:
       - name: Prepare static site
         env:
           # Defaults to Sepolia; set the repository variable to override it.
-          DEPLOYMENT_CHAIN_ID: ${{ vars.DEPLOYMENT_CHAIN_ID || '11155111' }}
+          # Defaults to Avalanche Fuji; set the repository variable to override it.
+          DEPLOYMENT_CHAIN_ID: ${{ vars.DEPLOYMENT_CHAIN_ID || '43113' }}
           DEPLOYMENT_MANIFEST_JSON: ${{ secrets.DEPLOYMENT_MANIFEST_JSON }}
         run: |
           set -euo pipefail

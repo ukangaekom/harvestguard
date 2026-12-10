@@ -140,12 +140,14 @@ https://<github-user>.github.io/<repository>/frontend/
 
 In the repository settings, enable **Pages → GitHub Actions**, then create:
 
-- Optional repository variable `DEPLOYMENT_CHAIN_ID`, such as `11155111` for Sepolia. It defaults to Sepolia when omitted.
+- Optional repository variable `DEPLOYMENT_CHAIN_ID`, such as `43113` for Avalanche Fuji. It defaults to Avalanche Fuji when omitted.
 - Repository secret `DEPLOYMENT_MANIFEST_JSON`, containing the JSON generated at `deployments/<chainId>.json` after deployment.
 
 The manifest must contain `hook`, `referenceOracle`, `compliance`, `issuerVault`, and `poolId`. The workflow validates these fields before publishing. The hosted page does not provide an RPC itself; users connect MetaMask to the configured chain, and the frontend reads the connected network ID before loading the matching manifest.
 
 For local Anvil, keep using `make local` and `make frontend`; a public GitHub Pages site cannot reach a user's `127.0.0.1:8545` node.
+
+Avalanche Fuji deployment details: chain ID `43113`, RPC `https://api.avax-test.network/ext/bc/C/rpc`, currency `AVAX`, and explorer `https://explorer-test.avax.network/c-chain`. Add `AVALANCHE_FUJI_RPC_URL` to `.env`, use the official Uniswap v4 PoolManager address for Fuji if one is available for the target deployment, and provide real Fuji ERC-20 addresses for `RWA_TOKEN` and `QUOTE_TOKEN`. The repository's `make deploy-avalanche-fuji` target does not deploy mock tokens or a test router.
 
 ---
 

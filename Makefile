@@ -8,7 +8,7 @@ ANVIL_RPC      ?= http://127.0.0.1:8545
 ANVIL_PORT     ?= 8545
 SCRIPT         := script/DeployHarvestGuard.s.sol:DeployHarvestGuard
 
-.PHONY: help install build test test-v gas coverage fmt clean anvil anvil-stop deploy-local local deploy-sepolia deploy-unichain-sepolia frontend
+.PHONY: help install build test test-v gas coverage fmt clean anvil anvil-stop deploy-local local deploy-sepolia deploy-unichain-sepolia deploy-avalanche-fuji frontend
 
 help:
 	@echo "make install                 install dependencies (forge-std, v4-periphery + v4-core)"
@@ -22,6 +22,7 @@ help:
 	@echo "make anvil-stop              stop the background Anvil node"
 	@echo "make deploy-sepolia          deploy to Sepolia (needs SEPOLIA_RPC_URL, PRIVATE_KEY, POOL_MANAGER)"
 	@echo "make deploy-unichain-sepolia deploy to Unichain Sepolia (needs UNICHAIN_SEPOLIA_RPC_URL, PRIVATE_KEY, POOL_MANAGER)"
+	@echo "make deploy-avalanche-fuji deploy to Avalanche Fuji (needs AVALANCHE_FUJI_RPC_URL, PRIVATE_KEY, POOL_MANAGER, RWA_TOKEN, QUOTE_TOKEN)"
 	@echo "make frontend                serve the local operator console on port 4173"
 
 install:
@@ -82,6 +83,14 @@ deploy-unichain-sepolia:
 	@test -n "$(RWA_TOKEN)" || (echo "RWA_TOKEN not set" && exit 1)
 	@test -n "$(QUOTE_TOKEN)" || (echo "QUOTE_TOKEN not set" && exit 1)
 	RUN_DEMO=false USE_MOCK_TOKENS=false DEPLOY_TEST_ROUTER=false forge script $(SCRIPT) --rpc-url $(UNICHAIN_SEPOLIA_RPC_URL) --broadcast -vv
+
+deploy-avalanche-fuji:
+	@test -n "$(AVALANCHE_FUJI_RPC_URL)" || (echo "AVALANCHE_FUJI_RPC_URL not set" && exit 1)
+	@test -n "$(PRIVATE_KEY)" || (echo "PRIVATE_KEY not set" && exit 1)
+	@test -n "$(POOL_MANAGER)" || (echo "POOL_MANAGER not set" && exit 1)
+	@test -n "$(RWA_TOKEN)" || (echo "RWA_TOKEN not set" && exit 1)
+	@test -n "$(QUOTE_TOKEN)" || (echo "QUOTE_TOKEN not set" && exit 1)
+	RUN_DEMO=false USE_MOCK_TOKENS=false DEPLOY_TEST_ROUTER=false forge script $(SCRIPT) --rpc-url $(AVALANCHE_FUJI_RPC_URL) --broadcast -vv
 
 frontend:
 	python3 -m http.server 4173
