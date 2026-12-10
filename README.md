@@ -130,6 +130,23 @@ The final command is a simulation because it omits `--broadcast`. If it succeeds
 
 For Unichain Sepolia use the corresponding `UNICHAIN_SEPOLIA_RPC_URL` and `make deploy-unichain-sepolia`; use the official Unichain explorer verification flow if automatic verification is unavailable.
 
+### GitHub Pages frontend deployment
+
+The workflow at `.github/workflows/deploy-frontend.yml` publishes the dependency-light console at:
+
+```text
+https://<github-user>.github.io/<repository>/frontend/
+```
+
+In the repository settings, enable **Pages → GitHub Actions**, then create:
+
+- Repository variable `DEPLOYMENT_CHAIN_ID`, such as `11155111` for Sepolia.
+- Repository secret `DEPLOYMENT_MANIFEST_JSON`, containing the JSON generated at `deployments/<chainId>.json` after deployment.
+
+The manifest must contain `hook`, `referenceOracle`, `compliance`, `issuerVault`, and `poolId`. The workflow validates these fields before publishing. The hosted page does not provide an RPC itself; users connect MetaMask to the configured chain, and the frontend reads the connected network ID before loading the matching manifest.
+
+For local Anvil, keep using `make local` and `make frontend`; a public GitHub Pages site cannot reach a user's `127.0.0.1:8545` node.
+
 ---
 
 ## 5. Known limitations

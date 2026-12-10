@@ -1,0 +1,81 @@
+name: Deploy frontend
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/**"
+      - "deployments/**"
+      - ".github/workflows/deploy-frontend.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Prepare static site
+        env:
+          DEPLOYMENT_CHAIN_ID: ${{ vars.DEPLOYMENT_CHAIN_ID }}
+          DEPLOYMENT_MANIFEST_JSON: ${{ secrets.DEPLOYMENT_MANIFEST_JSON }}
+        run: |
+          set -euo pipefail
+
+          test -n "${DEPLOYMENT_CHAIN_ID}" || {
+            echo "Repository variable DEPLOYMENT_CHAIN_ID is required" >&2
+            exit 1
+          }
+          test "${DEPLOYMENT_CHAIN_ID}" -eq "${DEPLOYMENT_CHAIN_ID}" || {
+            echo "DEPLOYMENT_CHAIN_ID must be numeric" >&2
+            exit 1
+          }
+
+          mkdir -p _site/frontend _site/deployments
+          cp frontend/index.html frontend/app.js frontend/styles.css _site/frontend/
+
+          if [ -n "${DEPLOYMENT_MANIFEST_JSON}" ]; then
+            printf '%s' "${DEPLOYMENT_MANIFEST_JSON}" > "_site/deployments/${DEPLOYMENT_CHAIN_ID}.json"
+          elif [ -f "deployments/${DEPLOYMENT_CHAIN_ID}.json" ]; then
+            cp "deployments/${DEPLOYMENT_CHAIN_ID}.json" "_site/deployments/"
+          else
+            echo "Provide DEPLOYMENT_MANIFEST_JSON or commit deployments/${DEPLOYMENT_CHAIN_ID}.json" >&2
+            exit 1
+          fi
+
+          jq empty "_site/deployments/${DEPLOYMENT_CHAIN_ID}.json"
+          for key in hook referenceOracle compliance issuerVault poolId; do
+            jq -e --arg key "${key}" '.[$key] != null' "_site/deployments/${DEPLOYMENT_CHAIN_ID}.json" >/dev/null || {
+              echo "Deployment manifest is missing: ${key}" >&2
+              exit 1
+            }
+          done
+
+          # Keep the existing /frontend/ URL while preventing Jekyll processing.
+          touch _site/.nojekyll
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
